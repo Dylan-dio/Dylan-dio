@@ -1,16 +1,32 @@
-## Hi there 👋
+👋🏼 Bonjour ! Je suis Dylan Dio.
 
-<!--
-**Dylan-dio/Dylan-dio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Je suis étudiant en deuxième année d'informatique à l'EPSI Montpellier, passionné par le développement Web et backend et la résolution de problèmes.
 
-Here are some ideas to get you started:
+Mon objectif est de devenir développeur fullstack.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+🚀 Ce que j'apprends en ce moment
+
+* 🌱 Je me perfectionne sur Vue.js, Symfony, Flutter et Django.
+* 💡 J'explore les bases du développement web avec PHP, Html/CSS et Javascript, du développement en python et C#.
+* 📚 Je suis le cursus du Master expert en informatique et système d'information (Bac +5).
+
+---
+
+💻 Mon Stack Technique
+
+Voici les outils et langages avec lesquels j'ai déjà travaillé sur des projets :
+
+* Langages : HTML, CSS, Javascript, Python, PHP, C#, SQL
+* Frameworks & Librairies : Vue.Js, Symfony, Bootstrap, Django, Flutter
+* Bases de données : MySQL, MariaDB, 
+* Outils : Git, Docker, VmWare Workstation Pro, Wamp, Windows Server, phpMyAdmin, Visual Studio Code, Looping
+
+
+---
+
+📬 Comment me contacter ?
+
+* **LinkedIn : https://www.linkedin.com/in/dylan-dio/
+* **Email : dylan.dio@outlook.com
